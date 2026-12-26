@@ -1,0 +1,1 @@
+{ "name": "process-gpt-packages", "private": true, "type": "module", "license": "SEE LICENSE IN LICENSE", "scripts": { "check": "node tools/check.mjs", "test": "node --test tools/check.test.mjs" } }
